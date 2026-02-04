@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.promo {
+  width: 600px;
+  margin: 40px auto;
+  border: 1px solid #ccc;
+  padding: 20px;
+}
+
+.title {
+  font-size: 20px;
+}
+
+.description {
+  font-size: 16px;
+}
+
+.btn {
+  margin-top: 10px;
+  padding: 8px 12px;
+}
+
+.panel {
+  margin-top: 15px;
+  display: block;
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .promo {
+    width: 100%;
+  }
+
+  .title {
+    font-size: 18px;
+  }
+
+  .description {
+    font-size: 14px;
+  }
+
+  .panel {
+    display: none;
+  }
+
+  .mobile-hide {
+    display: none;
+  }
+}
